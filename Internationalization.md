@@ -4,7 +4,7 @@ I'm looking for something that permits people not familiar with Git/GitHub to co
 
 ## Non-developer guide
 If you are not a developer and you still want to contribute you have two ways:
-* Learn something about Git and GitHub and their terminology (pull, push, clone, fork, pull request) and follow the developers guide ¯\\\_(ツ)_/¯ (out of the purpose of this guide);
+* Learn something about Git and GitHub and their terminology (pull, push, clone, fork, pull request) and follow the developers guide ¯\\\_(ツ)_/¯ (teaching this to you is out of the purpose of this guide);
 * Follow these steps:
   * Download this project as a ZIP file from the [Homepage](https://github.com/nico9889/OneNote2XournalppAddon);
   * Extract it;
