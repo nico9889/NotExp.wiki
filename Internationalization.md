@@ -11,7 +11,7 @@ If you are not a developer and you still want to contribute you have two ways:
   * Follow the steps from 3 to 5 of the developers guide;
   * Open a new **discussion** [here](https://github.com/nico9889/OneNote2XournalppAddon/discussions/new?category=internationalization) with category **Internationalization** and upload the translated file so I can take care of it for you (proper credit, if requested, will be given in the README file or Changelog).
 
-**Please be sure to open a Discussion and not an Issue to post the translation. The only issue here is that this guide is awful and I don't have time (or maybe I'm just too lazy?) to find and setup a proper method.**
+**Please be sure to open a Discussion and not an Issue to post the translation. The only issue here is that this guide is awful and I don't have time (or maybe I'm just too lazy?) to find and setup a proper way to translate this addon.**
 
 **Translations will be verified using automated translator and then will be approved.**
 
