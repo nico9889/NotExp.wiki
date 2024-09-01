@@ -1,3 +1,8 @@
+**WIP: I'm trying to simplify the translation process, I need some time to update the Wiki**
+
+<details>
+  <summary>Old text</summary>
+
 # Premise
 Starting from version 1.4.0 the addon supports localization in different languages but I don't have established a procedure do to that.
 I'm looking for something that permits people not familiar with Git/GitHub to contribute easily.
@@ -28,5 +33,6 @@ If you are a developer or you are familiar with Git/GitHub you can follow these 
 **Translations will be verified using automated translator and then will be approved.**
 
 Suggestions are welcomed.
+</details>
 
 Additional information can be found here: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization
