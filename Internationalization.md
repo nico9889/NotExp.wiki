@@ -11,7 +11,7 @@ Make sure you:
 - [ ] have a good enough knowledge of the English language. It's not strictly required for translating the add-on, but it's required to communicate with others;
 - [ ] have a good enough knowledge of the language you want to translate the add-on into. Preferably near native to make sure the translation is quality;
 - [ ] read this entire page before proceeding. It will save some time not to explain things twice :) (you are free to do any question about this guide if something is not clear).
-- [ ] you have a GitHub account. I'm sorry, but whichever method I would have choose, it would still have require an account of some kind.
+- [ ] have a GitHub account. I'm sorry, but whichever method I would have choose, it would still have require an account of some kind.
 
 # Introduction
 The add-on makes use of some built-in browser instructions to fetch the strings required. Those strings are saved into the `_locales/{language_code}/messages.json` folder, where `{language_code}` is the language in [ISO 639](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) standard.
@@ -24,7 +24,9 @@ For example, the American English translation would sit in `_locales/en-US`.
 
 # How to start
 I assume you know nothing about programming, Git or GitHub in general.
+
 **I assume as well that you already created an account on GitHub and you logged into.**
+
 As you can imagine, to start translating the add-on you need a new `messages.json` file corresponding to the language you want to translate this add-on into.
 Unfortunately, there's no way to create a new folder from GitHub, so I prepared a new dedicated issue form to request it's creation.
 
