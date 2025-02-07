@@ -1,3 +1,22 @@
+> [!IMPORTANT]  
+> As this project didn't receive any contribution on translation, I'm moving the internationalization process to Weblate, which should be more user-friendly and more familiar to the most.
+>
+> The project is currently waiting for approval for the free Hosted plan for open source projects.
+>
+> If it get approved, this guide will be updated with the necessary information. 
+>
+> Thank for you patience.
+
+Link to Weblate: https://hosted.weblate.org/projects/onenote2xournalpp.
+
+# Old guide
+
+> [!WARNING]  
+> I'm leaving this guide here only for reference. If the project get approved for Weblate Hosted, this will be removed.
+>
+> Please wait for the project approval on Weblate.
+
+
 **WIP: this is partially still a draft since I'm making changes to this guide trying to make the process the easiest as possible. I didn't really tests all the steps on myself, most of them are only theorical, please open an Issue if you find something that doesn't work.**
 
 In this page you will find some guidelines to translate this add-on into your language.
@@ -70,7 +89,6 @@ Click that button to make a request to merge your changes into the main reposito
 
 ## Wait, I know how Git and GitHub works, do I need to make all the steps manually as described?
 Obviously no, you can skip the "Language request" part. If you know Node.js you can create the required folder and run the command `npm run build`, so `messages.json` will be automatically created, otherwise you can make a copy the English version and edit that copy. Just be sure to set the language and/or the country code(s) correctly.
-
 
 
 Additional information can be found here: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization
