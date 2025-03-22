@@ -1,1 +1,1 @@
-Welcome to the OneNote2XournalppAddon wiki!
+Welcome to the NotExp wiki!
